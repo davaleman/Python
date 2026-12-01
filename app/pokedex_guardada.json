@@ -1,0 +1,20 @@
+[
+    {
+        "id": 2,
+        "nombre": "ivysaur",
+        "tipos": [
+            "grass",
+            "poison"
+        ],
+        "altura_m": 1.0,
+        "peso_kg": 13.0,
+        "estadisticas": {
+            "hp": 60,
+            "attack": 62,
+            "defense": 63,
+            "special-attack": 80,
+            "special-defense": 80,
+            "speed": 60
+        }
+    }
+]
